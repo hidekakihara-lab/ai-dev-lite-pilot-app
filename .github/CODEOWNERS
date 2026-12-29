@@ -1,0 +1,34 @@
+# ai-dev-lite 標準 CODEOWNERS（保護 5 カテゴリ）
+# 横展開先リポジトリでは必要に応じて @hidekakihara-lab を管理者／元請けアカウントへ置換すること。
+
+# 1. CI・保護設定
+/.github/workflows/ @hidekakihara-lab
+/.github/CODEOWNERS @hidekakihara-lab
+
+# 2. 依存定義・ビルド基盤
+/pyproject.toml @hidekakihara-lab
+/requirements*.txt @hidekakihara-lab
+/poetry.lock @hidekakihara-lab
+/uv.lock @hidekakihara-lab
+/package.json @hidekakihara-lab
+/package-lock.json @hidekakihara-lab
+/pnpm-lock.yaml @hidekakihara-lab
+/Dockerfile* @hidekakihara-lab
+
+# 3. 認証・認可・本番設定
+/auth/ @hidekakihara-lab
+/security/ @hidekakihara-lab
+/infra/ @hidekakihara-lab
+/deploy/ @hidekakihara-lab
+/config/prod* @hidekakihara-lab
+*.env* @hidekakihara-lab
+
+# 4. 共通オブジェクト
+/shared/ @hidekakihara-lab
+/common/ @hidekakihara-lab
+/core/ @hidekakihara-lab
+/schemas/ @hidekakihara-lab
+
+# 5. 元請け管理の受け入れテスト
+/tests/acceptance/ @hidekakihara-lab
+/acceptance_tests/ @hidekakihara-lab
